@@ -1,0 +1,73 @@
+2026-12-02T10:00:06-08:00 LAUNCH
+[I 2026-12-02 10:00:13.775 ServerApp] Extension package dask_labextension took 1.5932s to import
+[W 2026-12-02 10:00:13.775 ServerApp] A `_jupyter_server_extension_points` function was not found in dask_labextension. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2026-12-02 10:00:13.920 ServerApp] Extension package jupyter_lsp took 0.1441s to import
+[I 2026-12-02 10:00:14.126 ServerApp] Extension package jupyterlab took 0.1011s to import
+[I 2026-12-02 10:00:14.498 ServerApp] Extension package jupyterlab_git took 0.1066s to import
+[I 2026-12-02 10:00:14.692 ServerApp] Extension package jupyterlab_h5web took 0.1932s to import
+[I 2026-12-02 10:00:15.068 ServerApp] Extension package jupyterlab_jupytext took 0.3753s to import
+[I 2026-12-02 10:00:15.193 ServerApp] Extension package jupyterlab_nvdashboard took 0.1250s to import
+[W 2026-12-02 10:00:15.264 ServerApp] A `_jupyter_server_extension_points` function was not found in nbclassic. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2026-12-02 10:00:15.271 ServerApp] dask_labextension | extension was successfully linked.
+[I 2026-12-02 10:00:15.271 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-12-02 10:00:15.272 ServerApp] jupyter_resource_usage | extension was successfully linked.
+[I 2026-12-02 10:00:15.272 ServerApp] jupyter_server_proxy | extension was successfully linked.
+[I 2026-12-02 10:00:15.280 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2026-12-02 10:00:15.280 JupyterHubSingleUser] Starting jupyterhub single-user server extension version 5.4.4
+[I 2026-12-02 10:00:15.281 JupyterHubSingleUser] Using default url from environment $JUPYTERHUB_DEFAULT_URL: /lab/tree/global/homes/c/chaseg
+[I 2026-12-02 10:00:15.284 ServerApp] jupyterhub | extension was successfully linked.
+[W 2026-12-02 10:00:15.289 LabApp] 'extra_template_paths' was found in both NotebookApp and ServerApp. This is likely a recent change. This config will only be set in NotebookApp. Please check if you should also config these traits in ServerApp for your purpose.
+[I 2026-12-02 10:00:15.291 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-12-02 10:00:15.291 ServerApp] jupyterlab_code_formatter | extension was successfully linked.
+[I 2026-12-02 10:00:15.292 ServerApp] jupyterlab_git | extension was successfully linked.
+[I 2026-12-02 10:00:15.292 ServerApp] jupyterlab_h5web | extension was successfully linked.
+[I 2026-12-02 10:00:15.293 ServerApp] jupyterlab_jupytext | extension was successfully linked.
+[I 2026-12-02 10:00:15.293 ServerApp] jupyterlab_nvdashboard | extension was successfully linked.
+[I 2026-12-02 10:00:15.294 ServerApp] jupyterlab_slurm | extension was successfully linked.
+[I 2026-12-02 10:00:15.294 ServerApp] jupyterlab_wall | extension was successfully linked.
+[W 2026-12-02 10:00:15.299 NotebookApp] 'extra_template_paths' was found in both NotebookApp and ServerApp. This is likely a recent change. This config will only be set in NotebookApp. Please check if you should also config these traits in ServerApp for your purpose.
+[I 2026-12-02 10:00:15.301 ServerApp] nbclassic | extension was successfully linked.
+[I 2026-12-02 10:00:15.302 ServerApp] nbdime | extension was successfully linked.
+[W 2026-12-02 10:00:15.307 JupyterNotebookApp] 'extra_template_paths' was found in both NotebookApp and ServerApp. This is likely a recent change. This config will only be set in NotebookApp. Please check if you should also config these traits in ServerApp for your purpose.
+[I 2026-12-02 10:00:15.309 ServerApp] notebook | extension was successfully linked.
+[I 2026-12-02 10:00:15.311 ServerApp] Writing Jupyter server cookie secret to /tmp/jupyter-runtime-dd452fc1-880f-4227-afa6-80cf4832377b/jupyter_cookie_secret
+[I 2026-12-02 10:00:15.337 ServerApp] notebook_shim | extension was successfully linked.
+[I 2026-12-02 10:00:15.412 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-12-02 10:00:15.413 ServerApp] dask_labextension | extension was successfully loaded.
+[I 2026-12-02 10:00:15.415 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-12-02 10:00:15.416 ServerApp] jupyter_resource_usage | extension was successfully loaded.
+[I 2026-12-02 10:00:15.464 ServerApp] jupyter_server_proxy | extension was successfully loaded.
+[I 2026-12-02 10:00:15.467 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-12-02 10:00:15.536 JupyterHubSingleUser] Updating Hub with activity every 300 seconds
+[I 2026-12-02 10:00:15.537 ServerApp] jupyterhub | extension was successfully loaded.
+[I 2026-12-02 10:00:15.593 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[I 2026-12-02 10:00:15.856 LabApp] JupyterLab extension loaded from /global/common/software/nersc9/jupyter/ex/26-11/lib/python3.14/site-packages/jupyterlab
+[I 2026-12-02 10:00:15.857 LabApp] JupyterLab application directory is /global/common/software/nersc9/jupyter/ex/26-11/share/jupyter/lab
+[I 2026-12-02 10:00:15.858 LabApp] Extension Manager is 'pypi'.
+[I 2026-12-02 10:00:16.075 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-12-02 10:00:16.076 ServerApp] Registered jupyterlab_code_formatter server extension
+[I 2026-12-02 10:00:16.076 ServerApp] jupyterlab_code_formatter | extension was successfully loaded.
+[I 2026-12-02 10:00:16.088 ServerApp] jupyterlab_git | extension was successfully loaded.
+[I 2026-12-02 10:00:16.424 ServerApp] Jupyterlab-h5web extension will serve HDF5 files from /
+[I 2026-12-02 10:00:16.424 ServerApp] jupyterlab_h5web | extension was successfully loaded.
+[I 2026-12-02 10:00:16.425 ServerApp] [Jupytext Server Extension] Deriving an AsyncTextFileContentsManager from AsyncLargeFileManager
+[I 2026-12-02 10:00:16.426 ServerApp] jupyterlab_jupytext | extension was successfully loaded.
+[I 2026-12-02 10:00:16.427 ServerApp] Registered jupyterlab_nvdashboard server extension
+[I 2026-12-02 10:00:16.427 ServerApp] jupyterlab_nvdashboard | extension was successfully loaded.
+[I 2026-12-02 10:00:16.428 ServerApp] Registered jupyterlab_slurm server extension
+[I 2026-12-02 10:00:16.428 ServerApp] {'squeue_path': 'squeue', 'scancel_path': 'scancel', 'scontrol_path': 'scontrol', 'sbatch_path': 'sbatch', 'sacct_path': 'sacct'}
+[I 2026-12-02 10:00:16.442 ServerApp] Starting up handlers....
+    
+[I 2026-12-02 10:00:16.443 ServerApp] jupyterlab_slurm | extension was successfully loaded.
+[I 2026-12-02 10:00:16.444 ServerApp] Registered jupyterlab_wall server extension
+[I 2026-12-02 10:00:16.444 ServerApp] jupyterlab_wall | extension was successfully loaded.
+[I 2026-12-02 10:00:16.473 ServerApp] nbclassic | extension was successfully loaded.
+[I 2026-12-02 10:00:16.757 ServerApp] nbdime | extension was successfully loaded.
+[I 2026-12-02 10:00:16.839 ServerApp] notebook | extension was successfully loaded.
+[I 2026-12-02 10:00:16.839 ServerApp] Will shut down after 64800 seconds with no kernels.
+[I 2026-12-02 10:00:16.841 ServerApp] Serving notebooks from local directory: /
+[I 2026-12-02 10:00:16.842 ServerApp] Jupyter Server 2.21.1 is running at:
+[I 2026-12-02 10:00:16.842 ServerApp] http://0.0.0.0:38329/user/chaseg/perlmutter-exclusive-node-gpu/lab/tree/global/homes/c/chaseg?token=...
+[I 2026-12-02 10:00:16.842 ServerApp]     http://127.0.0.1:38329/user/chaseg/perlmutter-exclusive-node-gpu/lab/tree/global/homes/c/chaseg?token=...
+[I 2026-12-02 10:00:16.842 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[2026-12-03T00:00:24.565] error: *** JOB 62432117 ON nid200332 CANCELLED AT 2026-12-03T00:00:24 DUE TO TIME LIMIT ***
